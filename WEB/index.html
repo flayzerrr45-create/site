@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexcent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="stylesheet" href="style/responsive.css" />
+  </head>
+
+  <body>
+    <header id="home">
+      <div class="container">
+        <nav class="desktop-navigation" id="main-navigation">
+          <img src="img/logo.svg" alt="Nexcent" />
+          <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+          </button>
+          <ul class="desktop-navigation__list">
+            <li class="desktop-navigation__list-element_active">
+              <a href="#home">Home</a>
+            </li>
+            <li>
+              <a href="#service">Service</a>
+            </li>
+            <li>
+              <a href="#clients">Feature</a>
+            </li>
+            <li>
+              <a href="#service">Product</a>
+            </li>
+            <li>
+              <a href="#clients">Testimonial</a>
+            </li>
+            <li>
+              <a href="#support">FAQ</a>
+            </li>
+          </ul>
+          <div class="desktop-navigation__buttons">
+            <button class="button_light-sm" type="button" data-auth-open="login">Login</button>
+            <button class="button_primary-sm" type="button" data-auth-open="signup">Sign up</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <dialog class="auth-dialog" id="auth-dialog" aria-labelledby="auth-title">
+      <button class="auth-dialog__close" id="auth-close" type="button" aria-label="Close">&times;</button>
+      <form class="auth-dialog__form" id="auth-form">
+        <h2 id="auth-title">Login</h2>
+        <label id="auth-name-row" hidden>
+          Name
+          <input id="auth-name" type="text" name="name" autocomplete="name" />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" autocomplete="email" required />
+        </label>
+        <label>
+          Password
+          <input id="auth-password" type="password" name="password" minlength="8" autocomplete="current-password" required />
+        </label>
+        <button class="button_primary-sm auth-dialog__submit" id="auth-submit" type="submit">Login</button>
+        <p class="auth-dialog__message" id="auth-message" aria-live="polite"></p>
+      </form>
+    </dialog>
+    <main>
+      <section class="promo">
+        <div class="container">
+          <div class="promo__content">
+            <div class="promo__group">
+              <h1>Lessons and insights <span>from 8 years</span></h1>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Elementum nisi aliquet volutpat pellentesque volutpat est.
+              </p>
+              <button class="button_primary-xl" type="button" data-auth-open="signup">Register</button>
+            </div>
+            <img src="img/promo-img.svg" alt="" />
+          </div>
+        </div>
+      </section>
+      <section class="clients" id="clients">
+        <div class="container">
+          <h2>Our Clients</h2>
+          <p>We have been working with some Fortune 500+ clients</p>
+          <div class="clients__logos">
+            <img src="img/clients-logo-1.svg" alt="" />
+            <img src="img/clients-logo-2.svg" alt="" />
+            <img src="img/clients-logo-3.svg" alt="" />
+            <img src="img/clients-logo-4.svg" alt="" />
+            <img src="img/clients-logo-5.svg" alt="" />
+            <img src="img/clients-logo-6.svg" alt="" />
+          </div>
+        </div>
+      </section>
+      <section class="manage" id="service">
+        <div class="container">
+          <h2>
+            Manage your entire community <br />
+            in a single system
+          </h2>
+          <p class="manage__subtitle">Who is Nextcent suitable for?</p>
+          <div class="manage__cards">
+            <div class="manage__card">
+              <div class="manage__card-icon">
+                <img src="img/manage-1.svg" alt="" />
+              </div>
+              <h4>Membership Organisations</h4>
+              <p>
+                Our membership management software provides full automation of
+                membership renewals and payments
+              </p>
+            </div>
+            <div class="manage__card">
+              <div class="manage__card-icon">
+                <img src="img/manage-2.svg" alt="" />
+              </div>
+              <h4>National Associations</h4>
+              <p>
+                Our membership management software provides full automation of
+                membership renewals and payments
+              </p>
+            </div>
+            <div class="manage__card">
+              <div class="manage__card-icon">
+                <img src="img/manage-3.svg" alt="" />
+              </div>
+              <h4>Clubs & Groups</h4>
+              <p>
+                Our membership management software provides full automation of
+                membership renewals and payments
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <img src="img/logo-xl.svg" alt="" />
+          <div class="footer__item">
+            <h4>Company</h4>
+            <ul class="footer__item-links">
+              <li><a href="">About us</a></li>
+              <li><a href="">Blog</a></li>
+              <li><a href="">Pricing</a></li>
+              <li><a href="">Contact us</a></li>
+            </ul>
+          </div>
+          <div class="footer__item" id="support">
+            <h4>Support</h4>
+            <ul class="footer__item-links">
+              <li><a href="">Help center</a></li>
+              <li><a href="">Terms of service</a></li>
+              <li><a href="">Legal</a></li>
+              <li><a href="">Privacy policy</a></li>
+            </ul>
+          </div>
+          <div class="footer__item">
+            <h4>Stay up date</h4>
+            <form action="" class="footer__form">
+              <label>
+                <input
+                  class="footer__form-input"
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="Your email address"
+                />
+              </label>
+              <button type="submit" class="button_icon">
+                
+                <img src="" alt="">
+
+              </button>
+            </form>
+            <ul class="footer__item-social">
+              <li>
+                <a href=""> <!--фото--> </a>
+              </li>
+              <li><a href=""></a></li>
+              <li><a href=""></a></li>
+              <li><a href=""></a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__copyright">
+          Copyright © 2020 Nexcent ltd. All rights reserved
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

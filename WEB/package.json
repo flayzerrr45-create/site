@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "sass": "sass --watch style/responsive.scss:style/responsive.css"
+  },
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}
